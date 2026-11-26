@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220">
+  <defs>
+    <linearGradient id="h-bg" x1="20" y1="16" x2="196" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131C31"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </linearGradient>
+    <linearGradient id="h-top" x1="56" y1="50" x2="152" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE2D3"/>
+    </linearGradient>
+    <linearGradient id="h-bot" x1="68" y1="108" x2="164" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="18" y="18" width="184" height="184" rx="42" fill="url(#h-bg)" stroke="#2563EB" stroke-width="3"/>
+  <g fill="none" stroke="#93C5FD" stroke-opacity="0.32" stroke-width="4" stroke-linecap="round">
+    <path d="M44 60 V44 H60"/>
+    <path d="M160 44 H176 V60"/>
+    <path d="M44 160 V176 H60"/>
+    <path d="M160 176 H176 V160"/>
+  </g>
+  <circle cx="166" cy="56" r="5.5" fill="#10B981"/>
+
+  <path d="M 151 54 H 87 C 69 54 58 64 58 82 V 94 C 58 110 68 121 85 121 H 101 L 115 98 H 88 C 83 98 81 96 81 91 V 83 C 81 78 83 76 88 76 H 144 Z" fill="url(#h-top)"/>
+  <path d="M 69 166 H 133 C 151 166 162 156 162 138 V 126 C 162 110 152 99 135 99 H 119 L 105 122 H 132 C 137 122 139 124 139 129 V 137 C 139 142 137 144 132 144 H 76 Z" fill="url(#h-bot)"/>
+
+  <text x="234" y="106" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#071426">
+    SECTL <tspan fill="#2563EB">Steward</tspan>
+  </text>
+  <text x="236" y="152" font-family="'Microsoft YaHei', 'PingFang SC', 'Inter', sans-serif" font-size="25" font-weight="600" letter-spacing="2" fill="#475569">
+    SECTL 集控管家 · 教室终端安全守护中心
+  </text>
+</svg>

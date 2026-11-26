@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "./styles/fonts.css";
+@import "./styles/tokens.css";
+@import "./styles/design-system.css" layer(base);
+@import "./styles/dark-theme.css";
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-border: hsl(var(--border));
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  :root.dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--home-bg, hsl(var(--background)));
+    color: hsl(var(--foreground));
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body.steward-overlay-body {
+    background: transparent !important;
+    overflow: hidden;
+  }
+
+  body.steward-overlay-body::before,
+  body.steward-overlay-body::after {
+    display: none !important;
+  }
+}
+
+@layer components {
+  .steward-shell {
+    display: grid;
+    grid-template-columns: 188px minmax(0, 1fr);
+    min-height: 100vh;
+    background: var(--home-bg);
+  }
+
+  .steward-rail {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 18px 14px;
+    border-right: 1px solid var(--home-border);
+    background: var(--home-panel);
+  }
+
+  .steward-nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: hsl(var(--muted-foreground));
+    text-align: left;
+    transition: background-color 140ms ease, color 140ms ease;
+  }
+
+  .steward-nav-btn:hover {
+    background: hsl(var(--muted) / 0.65);
+    color: hsl(var(--foreground));
+  }
+
+  .steward-nav-btn.is-active {
+    background: color-mix(in srgb, var(--home-primary) 13%, transparent);
+    color: var(--home-primary);
+    font-weight: 600;
+  }
+
+  .steward-card {
+    background: var(--home-panel);
+    border: 1px solid var(--home-border);
+    border-radius: 12px;
+  }
+
+  .steward-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid var(--home-border);
+    background: var(--home-panel);
+    color: hsl(var(--foreground));
+    transition: opacity 120ms ease, border-color 120ms ease, background-color 120ms ease;
+  }
+
+  .steward-btn:hover:not(:disabled) {
+    border-color: var(--home-primary);
+  }
+
+  .steward-btn-primary {
+    background: var(--home-primary);
+    border-color: var(--home-primary);
+    color: #ffffff;
+  }
+
+  .dark .steward-btn-primary {
+    color: #050505;
+  }
+
+  .steward-btn-danger {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff;
+  }
+
+  .steward-input {
+    width: 100%;
+    padding: 8px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--home-border);
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-size: 13px;
+  }
+}

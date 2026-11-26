@@ -1,0 +1,245 @@
+/* SECTL - 黑白极简像素风全局样式 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-width: 0;
+  border-style: solid;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-sans);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  line-height: 1.5;
+  min-height: 100vh;
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+}
+
+/* 标题 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 2.75rem;
+  letter-spacing: -0.035em;
+}
+h2 {
+  font-size: 2rem;
+  line-height: 2.25rem;
+  letter-spacing: -0.03em;
+}
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+}
+h4 {
+  font-size: 1.25rem;
+  line-height: 1.625rem;
+}
+h5 {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+h6 {
+  font-size: 1rem;
+  line-height: 1.375rem;
+}
+
+/* 文字大小工具类 */
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+/* 等宽字体 */
+code,
+kbd,
+pre,
+samp,
+.font-mono {
+  font-family: var(--font-mono);
+  font-feature-settings: 'liga' 0;
+}
+
+/* 链接 */
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/* 选区颜色 */
+::selection {
+  background-color: hsl(var(--foreground));
+  color: hsl(var(--background));
+}
+
+/* 滚动条 - 像素风 */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+  border-left: 1px solid hsl(var(--border));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--foreground));
+  border: 2px solid hsl(var(--background));
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+::-webkit-scrollbar-corner {
+  background: hsl(var(--background));
+}
+
+/* Firefox 滚动条 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--foreground)) hsl(var(--background));
+}
+
+/* 暗色模式 - 极简柔和阴影 */
+.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(255, 255, 255, 0.05);
+}
+.dark .shadow {
+  box-shadow: 0 1px 3px 0 rgba(255, 255, 255, 0.08);
+}
+.dark .shadow-md {
+  box-shadow: 0 2px 4px -1px rgba(255, 255, 255, 0.1);
+}
+.dark .shadow-lg {
+  box-shadow: 0 4px 8px -2px rgba(255, 255, 255, 0.12);
+}
+.dark .shadow-xl {
+  box-shadow: 0 8px 16px -4px rgba(255, 255, 255, 0.15);
+}
+
+/* 浅色模式 - 极简柔和阴影 */
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.08);
+}
+.shadow-md {
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+}
+.shadow-lg {
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.12);
+}
+.shadow-xl {
+  box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.15);
+}
+
+/* 动画工具类 */
+@keyframes pixel-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-pixel-blink {
+  animation: pixel-blink 1s steps(1) infinite;
+}
+
+@keyframes pixel-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pixel-fade-in {
+  animation: pixel-fade-in 200ms steps(4) both;
+}
+
+/* 焦点环 - 像素风 */
+*:focus-visible {
+  outline: 2px solid hsl(var(--foreground));
+  outline-offset: 2px;
+}
+
+/* 禁用状态 */
+*:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* 输入框 placeholder */
+input::placeholder,
+textarea::placeholder {
+  color: hsl(var(--muted-foreground));
+  opacity: 1;
+}
+
+/* 移除默认按钮样式 */
+button {
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+
+/* 表格 */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}

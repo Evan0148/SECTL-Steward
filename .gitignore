@@ -1,0 +1,10 @@
+/target
+/node_modules
+/dist
+/.tauri
+/crates/steward-app/target
+/crates/steward-app/gen/schemas
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

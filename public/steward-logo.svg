@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="16" x2="472" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131C31"/>
+      <stop offset="55%" stop-color="#0A0F1C"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="256" y1="12" x2="256" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="s-top" x1="120" y1="100" x2="360" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE2D3"/>
+    </linearGradient>
+    <linearGradient id="s-bot" x1="150" y1="260" x2="392" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="url(#bg)"/>
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="url(#glow)"/>
+  <rect x="15" y="15" width="482" height="482" rx="109" fill="none" stroke="url(#rim)" stroke-width="6"/>
+
+  <g fill="none" stroke="#93C5FD" stroke-opacity="0.32" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 122 V82 H118"/>
+    <path d="M394 82 H434 V122"/>
+    <path d="M78 390 V430 H118"/>
+    <path d="M394 430 H434 V390"/>
+  </g>
+
+  <circle cx="406" cy="112" r="14" fill="#10B981"/>
+  <circle cx="406" cy="112" r="14" fill="none" stroke="#0A0F1C" stroke-width="4" opacity="0.5"/>
+
+  <!-- Upper S half (Warm Cream) -->
+  <path d="M 366 106
+           H 194
+           C 146 106 118 134 118 182
+           V 214
+           C 118 258 144 286 190 286
+           H 232
+           L 268 226
+           H 196
+           C 184 226 178 220 178 208
+           V 184
+           C 178 172 184 166 196 166
+           H 346
+           Z"
+        fill="url(#s-top)"/>
+
+  <!-- Lower S half (Electric Azure-Cobalt) -->
+  <path d="M 146 406
+           H 318
+           C 366 406 394 378 394 330
+           V 298
+           C 394 254 368 226 322 226
+           H 280
+           L 244 286
+           H 316
+           C 328 286 334 292 334 304
+           V 328
+           C 334 340 328 346 316 346
+           H 166
+           Z"
+        fill="url(#s-bot)"/>
+</svg>
